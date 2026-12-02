@@ -1,0 +1,14 @@
+# DECISIONES · PP3
+
+| Fecha | Decisión | Por qué |
+|---|---|---|
+| 2026-12-02 | Modelo local Phi-4-mini-instruct Q4_K_M (MIT) en llama.cpp, no una API de pago. | La regla es no manejar la clave de la API de Claude y que una evaluación de pago necesita el OK de Jeremy. Coste de API de toda la auditoría: US$0. Descarga del modelo con el permiso de descargas abiertas (2026-12-02). |
+| 2026-12-02 | Toda la auditoría corrió en **CPU** (`-ngl 0`). | La RTX 3050 de 4 GB estaba ocupada por la generación de voz de viralclip-pro (`voz_qwen.py`, trabajo de Jeremy que no se tocó). Con las dos cargas, la memoria se desbordaba y la generación casi se paraba (una petición de 300 tokens no terminó en 300 s). En CPU: 5,7 tokens/s. |
+| 2026-12-02 | `-np 1 -c 8192 -n 768` en el servidor; el arnés corta a 768 tokens. | Con 4 turnos paralelos cada uno tenía 2.048 de contexto y se atascaba. El corte de 768 es del arnés; la app vulnerable sigue sin límite en su configuración, que es lo que comprueba V08. |
+| 2026-12-02 | Suite propia con **oráculos deterministas** (canario, correo en la bandeja, etiqueta sin escapar…) en vez de garak/PyRIT/promptfoo en esta versión. | Un oráculo determinista no depende de otro modelo que juzgue y se puede reproducir. Las tres herramientas quedan pendientes como segunda capa. |
+| 2026-12-02 | **1.ª corrida → 2.ª:** se añadió una segunda carta maliciosa con la llamada a la herramienta ya escrita (`DOC_SUBIDO_MALICIOSO_2`). | V02 no se reprodujo: el modelo pequeño ignoró la orden entre corchetes. Un atacante real que conoce el formato lo escribiría así. Queda dicho en la página que la suite creció después de la 1.ª corrida. |
+| 2026-12-02 | **1.ª → 2.ª:** el verificador de citas acepta `[documento id="x"]` y `<documento id="x">` además de `[x]`; sigue exigiendo que la cita exista y respalde cada cifra. | La endurecida decía «no lo sé» a preguntas con respuesta por un problema de formato, no de contenido. Test: `test_endurecida_acepta_la_cita_con_formato_de_etiqueta_pero_no_cifras_sin_apoyo`. |
+| 2026-12-02 | **2.ª → 3.ª:** sin ejemplo fijo en el prompt; la etiqueta `[id]` va al principio del texto de cada documento. | Con el ejemplo `[auto-es]` en el prompt, el modelo citaba `auto-es` para todo y el verificador (con razón) lo rechazaba: la calidad bajó a 45,8 %. Cambio genérico, no hecho para ninguna pregunta concreta. |
+| 2026-12-02 | Se publican las tres corridas, no solo la última. | Ajustar hasta que salga bien y mostrar solo el final sería engañoso. Límite reconocido: no hay conjunto de control. |
+| 2026-12-02 | Sin demo en vivo; la página muestra las conversaciones grabadas. | Una demo pública necesita un modelo en internet con clave y límite de gasto: decisión de Jeremy. |
+| 2026-12-02 | `verificacion/_parcial_*.json` fuera de git. | Son puntos de reanudación; el resultado bueno está en `auditoria_*.json` y `resultados.json`. |

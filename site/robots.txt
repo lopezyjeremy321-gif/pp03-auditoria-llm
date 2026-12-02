@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pp03-auditoria-llm.vercel.app/sitemap.xml

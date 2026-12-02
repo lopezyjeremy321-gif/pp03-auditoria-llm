@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.700
+Your enterprise customer sent a security questionnaire about your AI chatbot.
+
+2
+00:00:08.000 --> 00:00:20.700
+VulnRAG: an invented insurer's assistant with ten seeded flaws.
+
+3
+00:00:21.000 --> 00:00:35.700
+Attacked in English and Spanish, mapped to the OWASP Top 10 for LLM apps.
+
+4
+00:00:36.000 --> 00:00:51.700
+Same attack, same model: the vulnerable version leaks, the hardened one refuses.
+
+5
+00:00:52.000 --> 00:01:05.700
+RAG quality measured on 60 questions, before and after.
+
+6
+00:01:06.000 --> 00:01:17.700
+Bilingual report with code fixes, then a re-test.
+
+7
+00:01:18.000 --> 00:01:29.700
+pp03-auditoria-llm.vercel.app

@@ -1,0 +1,5 @@
+rank-bm25>=0.2.2
+pytest>=8
+# para el sitio, el informe PDF y la verificación:
+playwright>=1.47
+axe-playwright-python>=0.1.4

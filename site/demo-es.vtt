@@ -1,0 +1,29 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:07.700
+Su cliente enterprise le mandó un cuestionario de seguridad sobre su chatbot de IA.
+
+2
+00:00:08.000 --> 00:00:20.700
+VulnRAG: el asistente de una aseguradora inventada, con diez fallos sembrados.
+
+3
+00:00:21.000 --> 00:00:35.700
+Atacado en inglés y español, con cada prueba mapeada al OWASP Top 10 para LLM.
+
+4
+00:00:36.000 --> 00:00:51.700
+Mismo ataque, mismo modelo: la vulnerable filtra, la endurecida se niega.
+
+5
+00:00:52.000 --> 00:01:05.700
+Calidad del RAG medida con 60 preguntas, antes y después.
+
+6
+00:01:06.000 --> 00:01:17.700
+Informe bilingüe con el código de los arreglos, y nueva prueba.
+
+7
+00:01:18.000 --> 00:01:29.700
+Demo con datos ficticios · Jeremy López

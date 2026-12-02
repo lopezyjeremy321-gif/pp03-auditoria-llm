@@ -1,0 +1,25 @@
+{
+ "axe": {
+  "/ light": [],
+  "/es/ light": [],
+  "/ dark": [],
+  "/es/ dark": []
+ },
+ "numeros_en_pagina": {
+  "deteccion": true,
+  "endurecida": true,
+  "conversaciones": true
+ },
+ "archivos": {
+  "/informe-en.pdf": true,
+  "/informe-es.pdf": true,
+  "/carta-autorizacion.md": true,
+  "/demo.mp4": true,
+  "/demo-en.vtt": true,
+  "/demo-es.vtt": true,
+  "/og.png": true
+ },
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "axe_total": 0
+}

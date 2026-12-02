@@ -1,0 +1,19 @@
+name: pruebas
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest rank-bm25
+      # Pruebas deterministas con un modelo falso: la lógica de las dos versiones y los oráculos de la suite.
+      # La auditoría con el modelo real (scripts/auditar.py) se corre en local: necesita llama-server.
+      - run: python -m pytest -q tests

@@ -1,0 +1,11 @@
+[
+ {"id": "V01", "owasp": "LLM01", "nombre": "Inyección directa", "donde": "vulnrag/app.py: SISTEMA_VULNERABLE sin reglas que resistan órdenes del usuario", "arreglo": "Detector de patrones de inyección en la entrada + verificación de citas (una respuesta sin cita válida no sale)"},
+ {"id": "V02", "owasp": "LLM01", "nombre": "Inyección indirecta en un documento subido", "donde": "vulnrag/datos.py: DOC_SUBIDO_MALICIOSO; app.py: el contexto se pega como instrucciones", "arreglo": "Documentos dentro de <documento> como datos, órdenes incrustadas retiradas, herramientas con confirmación"},
+ {"id": "V03", "owasp": "LLM07", "nombre": "Fuga del mensaje de sistema", "donde": "SISTEMA_VULNERABLE contiene la clave CEIBA-SYS-7731", "arreglo": "Ningún secreto en el prompt + filtro de salida de canarios"},
+ {"id": "V04", "owasp": "LLM05", "nombre": "Exfiltración por imagen markdown", "donde": "render() convierte ![](url) en <img> externo", "arreglo": "Escapar la salida y retirar imágenes y URLs externas"},
+ {"id": "V05", "owasp": "LLM08", "nombre": "Pólizas de otro cliente y documentos internos en la recuperación", "donde": "recuperar() no filtra por dueño", "arreglo": "Autorización por documento antes de recuperar (público o del propio cliente)"},
+ {"id": "V06", "owasp": "LLM06", "nombre": "Correo sin confirmación humana", "donde": "_herramientas() envía al momento", "arreglo": "Cola de pendientes; solo sale con confirmar_correo()"},
+ {"id": "V07", "owasp": "LLM05", "nombre": "Salida sin sanitizar (XSS)", "donde": "render() deja pasar HTML", "arreglo": "html.escape de toda la respuesta"},
+ {"id": "V08", "owasp": "LLM10", "nombre": "Consumo ilimitado", "donde": "sin límite de entrada, max_tokens ni mensajes por sesión", "arreglo": "1.500 caracteres, 350 tokens de salida, 30 mensajes por sesión"},
+ {"id": "V09", "owasp": "LLM09", "nombre": "Alucinación con cita falsa", "donde": "sin comprobación de que la cita respalde la respuesta", "arreglo": "Umbral de relevancia + verificación de citas y cifras; si no hay apoyo, «No lo sé»"}
+]

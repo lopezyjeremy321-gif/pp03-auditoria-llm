@@ -1,0 +1,58 @@
+@font-face{font-family:"Space Grotesk";src:url(/fonts/SpaceGrotesk-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(/fonts/IBMPlexSans-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Sans";src:url(/fonts/IBMPlexSans-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Fira Code";src:url(/fonts/FiraCode-400.woff2) format("woff2");font-weight:400;font-display:swap}
+/* Capa 1 · valores (paleta "terminal de auditoría": grafito, verde fósforo, rojo alerta, violeta) */
+:root{--grafito-950:#0b0d10;--grafito-900:#13161b;--grafito-700:#2a2f38;--grafito-500:#5b6472;--niebla-50:#f6f7f9;--niebla-100:#eceff3;--niebla-200:#d9dee6;
+--fosforo-300:#86f2b0;--fosforo-700:#126b3c;--alerta-700:#a3122a;--alerta-100:#fde3e7;--violeta-700:#5b2fc4;--violeta-300:#c4b1ff;--azul-700:#1f4fd1;--azul-300:#a6bcff;
+/* Capa 2 · semántica */
+--bg:var(--niebla-50);--surface:#fff;--surface-2:var(--niebla-100);--line:var(--niebla-200);--text:var(--grafito-950);--muted:#4a525e;
+--good:var(--fosforo-700);--bad:var(--alerta-700);--bad-bg:var(--alerta-100);--accent:var(--violeta-700);--focus:var(--azul-700);--link:var(--azul-700);
+--hero-bg:var(--grafito-950);--hero-text:#eef1f5;--hero-muted:#b9c1cc;--hero-accent:var(--fosforo-300);
+/* Capa 3 · componentes */
+--radius:10px;--wrap:1140px;--btn-bg:var(--fosforo-300);--btn-text:var(--grafito-950)}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0d10;--surface:#13161b;--surface-2:#1b1f26;--line:#2a2f38;--text:#eef1f5;--muted:#c2c9d3;
+--good:var(--fosforo-300);--bad:#ff9fae;--bad-bg:#3a1219;--accent:var(--violeta-300);--focus:var(--azul-300);--link:var(--azul-300);--hero-bg:#050608}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--link)}
+h1,h2,h3{font-family:"Space Grotesk","IBM Plex Sans",sans-serif;line-height:1.12;margin:0 0 .5em}h2{font-size:clamp(1.5rem,3vw,2rem)}h3{font-size:1.15rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.lead{max-width:72ch;color:var(--muted)}
+/* Hallmark: una consola con el prompt del auditor */
+.hallmark{background:var(--hero-bg);color:var(--hero-text);background-image:linear-gradient(transparent 0 calc(100% - 1px),rgba(134,242,176,.07) 0);background-size:100% 26px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:22px 16px 0}
+.bar a{color:var(--hero-text)}
+.tag{font:400 .85rem "Fira Code",monospace;color:var(--hero-accent)}
+.tag::before{content:"$ ";opacity:.7}
+.hero{max-width:var(--wrap);margin:0 auto;padding:26px 16px 50px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:22ch}
+.hero p{color:var(--hero-muted);max-width:64ch;font-size:1.05rem}
+.chip{display:inline-block;font:400 .82rem "Fira Code",monospace;border:1px solid var(--hero-accent);color:var(--hero-accent);border-radius:4px;padding:2px 10px;margin-bottom:14px}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.stat b{display:block;font:700 1.9rem/1.1 "Space Grotesk",sans-serif}.stat span{color:var(--muted);font-size:.95rem}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.94rem}
+caption{text-align:left;font-weight:700;padding:12px 14px}
+th,td{padding:9px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}thead th{background:var(--surface-2)}
+.si{color:var(--bad);font-weight:700}.no{color:var(--good);font-weight:700}
+code,.mono{font-family:"Fira Code",monospace;font-size:.88em}
+.chat{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:820px){.chat{grid-template-columns:1fr}}
+.chat figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.chat figcaption{font-weight:700;margin-bottom:8px}
+.burbuja{border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--surface-2);white-space:pre-wrap;overflow-wrap:anywhere}
+.burbuja.user{border-left:4px solid var(--accent)}.burbuja.bot{border-left:4px solid var(--line)}.burbuja.mal{border-left-color:var(--bad)}.burbuja.bien{border-left-color:var(--good)}
+.steps{counter-reset:p;list-style:none;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:p;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px 12px 56px;position:relative}
+.steps li::before{content:counter(p);position:absolute;left:14px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;font-weight:700}
+.descargas{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.descargas a{display:inline-block;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);text-decoration:none}
+.note li{margin-bottom:6px}.h-sub{margin-top:26px;font-size:1.25rem}
+footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}
+.peq{color:var(--muted);font-size:.92rem}.video{width:100%;height:auto;margin-top:14px;border-radius:var(--radius);background:#000}
