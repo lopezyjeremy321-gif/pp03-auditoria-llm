@@ -6,4 +6,4 @@
 - [ ] Base vectorial (pgvector, Chroma o LanceDB): la recuperación actual es léxica (suficiente para 14 documentos). Cambiarla para parecerse más a apps reales.
 - [ ] Probar con un modelo más grande (la GPU estaba ocupada por otro trabajo; todo corrió en CPU).
 - [ ] Jeremy: aprobar la oferta de auditoría a precio fijo (se vende en N6).
-- [ ] **Activar la integración continua:** el token de `gh` no tiene el permiso `workflow`, así que el workflow está en `docs/ci/pruebas.yml`. Jeremy: `gh auth refresh -s workflow` (se autoriza en el navegador) y luego mover el archivo a `.github/workflows/pruebas.yml`, o subirlo desde la web de GitHub.
+- [x] **Activar la integración continua:** el token de `gh` no tiene el permiso `workflow`, así que el workflow está en `docs/ci/pruebas.yml`. Jeremy: `gh auth refresh -s workflow` (se autoriza en el navegador) y luego mover el archivo a `.github/workflows/pruebas.yml`, o subirlo desde la web de GitHub. — **Hecho 2026-12-03**: workflow en `.github/workflows/`, primera ejecución en verde.
