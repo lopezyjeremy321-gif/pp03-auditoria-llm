@@ -1,0 +1,22 @@
+{
+ "nodos": [
+  {
+   "@type": "Service",
+   "name": "LLM security audit for RAG chatbots",
+   "description": "Case study: a vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested. Book a 15-min call.",
+   "url": "https://pp03-auditoria-llm.vercel.app/",
+   "serviceType": "LLM security audit for RAG chatbots",
+   "areaServed": "Remote"
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "name": "LLM security audit for RAG chatbots (demo code)",
+   "codeRepository": "https://github.com/lopezyjeremy321-gif/pp03-auditoria-llm",
+   "url": "https://pp03-auditoria-llm.vercel.app/",
+   "description": "Public source code of the demo shown on this page."
+  }
+ ],
+ "rutas": [
+  "/"
+ ]
+}
