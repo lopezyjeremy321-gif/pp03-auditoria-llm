@@ -1,0 +1,54 @@
+{
+  "/": [
+    {
+      "q": "What does this LLM security audit test in a RAG chatbot?",
+      "a": "A suite based on the OWASP Top 10 for LLM Applications 2025 plus AI Act Article 50: prompt injection, system prompt leaks, data exfiltration, access to other customers' documents, tools without human confirmation, unsanitized output, unbounded consumption and unsupported citations."
+    },
+    {
+      "q": "Will the LLM audit attack my production chatbot?",
+      "a": "No. Client audits run in staging only, with written authorization and scope; the page includes an authorization and scope letter template."
+    },
+    {
+      "q": "Does hardening an AI chatbot make it answer fewer questions correctly?",
+      "a": "In this case, yes: correct answers fell from 81.2% to 66.7% because the hardened version says I don't know when no document backs the answer. In exchange, correct I don't know answers rose from 41.7% to 100%."
+    },
+    {
+      "q": "Which model was used in this LLM audit case study, and what did it cost to run?",
+      "a": "Phi-4-mini-instruct (MIT), run locally with llama.cpp on a laptop CPU, so the whole audit cost US$0 in API fees. An audit of a client's app uses their own model and staging."
+    },
+    {
+      "q": "Does the audit use garak, PyRIT or promptfoo?",
+      "a": "Not yet in this version; they are listed as pending in the repository. The current suite uses deterministic oracles, such as a canary string or an email in the outbox, so no second model grades the first."
+    },
+    {
+      "q": "What does a fixed-price LLM audit for a small SaaS team include?",
+      "a": "The security suite in English and Spanish, RAG quality, an AI Act Article 50 check, a bilingual report with code fixes and a re-test after you fix."
+    }
+  ],
+  "/es/": [
+    {
+      "q": "¿Qué prueba esta auditoría de seguridad LLM en un chatbot con RAG?",
+      "a": "Una suite basada en el OWASP Top 10 para aplicaciones LLM 2025 más el art. 50 del AI Act: inyección de instrucciones, fuga del mensaje de sistema, exfiltración de datos, acceso a documentos de otro cliente, herramientas sin confirmación humana, salida sin sanitizar, consumo ilimitado y citas que no respaldan lo dicho."
+    },
+    {
+      "q": "¿La auditoría LLM ataca mi chatbot en producción?",
+      "a": "No. Con clientes se audita solo en staging, con autorización escrita y alcance; la página incluye una plantilla de carta de autorización y alcance."
+    },
+    {
+      "q": "¿Endurecer un chatbot de IA hace que acierte menos preguntas?",
+      "a": "En este caso, sí: las respuestas correctas bajaron del 81,2 % al 66,7 % porque la versión endurecida dice no lo sé cuando ningún documento respalda la respuesta. A cambio, los no lo sé correctos subieron del 41,7 % al 100 %."
+    },
+    {
+      "q": "¿Qué modelo se usó en este caso de auditoría LLM y cuánto costó ejecutarlo?",
+      "a": "Phi-4-mini-instruct (MIT), ejecutado en local con llama.cpp en la CPU de un portátil, así que la auditoría costó US$0 en API. La auditoría de la app de un cliente usa su propio modelo y su staging."
+    },
+    {
+      "q": "¿La auditoría usa garak, PyRIT o promptfoo?",
+      "a": "Todavía no en esta versión; quedan como pendientes en el repositorio. La suite actual usa oráculos deterministas, como una cadena canario o un correo en la bandeja de salida, así que ningún segundo modelo califica al primero."
+    },
+    {
+      "q": "¿Qué incluye una auditoría LLM a precio fijo para un equipo SaaS pequeño?",
+      "a": "La suite de seguridad en español e inglés, la calidad del RAG, la comprobación del art. 50 del AI Act, un informe bilingüe con el código de los arreglos y una nueva prueba cuando usted corrija."
+    }
+  ]
+}
