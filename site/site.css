@@ -32,6 +32,7 @@ section{padding:40px 0;border-top:1px solid var(--line)}
 .hero h1{font-size:clamp(2rem,5vw,3.2rem);max-width:22ch}
 .hero p{color:var(--hero-muted);max-width:64ch;font-size:1.05rem}
 .chip{display:inline-block;font:400 .82rem "Fira Code",monospace;border:1px solid var(--hero-accent);color:var(--hero-accent);border-radius:4px;padding:2px 10px;margin-bottom:14px}
+.link-sec{color:inherit;font-weight:700;text-underline-offset:3px}
 .cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}

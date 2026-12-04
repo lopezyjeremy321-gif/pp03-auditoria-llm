@@ -1,10 +1,10 @@
-# LLM security audit case study: OWASP Top 10 on a RAG app
+# LLM security audit for RAG chatbots
 
-> Case study: a deliberately vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested.
+> Case study: a vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested. Book a 15-min call.
 
 ## Pages
-- [LLM security audit case study: OWASP Top 10 on a RAG app](https://pp03-auditoria-llm.vercel.app/): Case study: a deliberately vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested.
-- [Auditoría de seguridad LLM con OWASP Top 10: caso de app RAG](https://pp03-auditoria-llm.vercel.app/es/): Caso de estudio: un chatbot RAG vulnerable a propósito, auditado con el OWASP Top 10 para aplicaciones LLM 2025, endurecido y probado de nuevo.
+- [LLM security audit for RAG chatbots | Jeiperd](https://pp03-auditoria-llm.vercel.app/): Case study: a vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested. Book a 15-min call.
+- [Auditoría de seguridad LLM para chatbots RAG | Jeiperd](https://pp03-auditoria-llm.vercel.app/es/): Caso de estudio: un chatbot RAG vulnerable, auditado con el OWASP Top 10 para aplicaciones LLM 2025, endurecido y probado otra vez. Agenda 15 minutos.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

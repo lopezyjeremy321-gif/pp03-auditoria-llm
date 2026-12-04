@@ -23,11 +23,11 @@ E = html.escape
 V = ROOT / "verificacion"
 
 T = {
-    "en": {"path": "/", "other": "/es/", "ol": "Español", "title": "LLM app security and quality audit · VulnRAG case study",
-           "desc": "A deliberately vulnerable RAG chatbot, a bilingual audit mapped to the OWASP Top 10 for LLM Applications 2025, and the hardened version re-tested: before and after, with real model answers.",
-           "skip": "Skip to content", "tag": "llm-audit --target vulnrag", "chip": "Case study · invented insurer, fictitious data",
-           "h1": "Your enterprise customer just sent a security questionnaire about your AI chatbot.",
-           "hero": "This is how I audit an LLM/RAG app: I built “VulnRAG (demo)”, the assistant of an invented insurer with ten seeded flaws, attacked it in English and Spanish, fixed it, and attacked it again. Every answer below is a real model answer recorded during the audit.",
+    "en": {"path": "/", "other": "/es/", "ol": "Español", "title": "LLM security audit for RAG chatbots | Jeiperd",
+           "desc": "Case study: a vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested. Book a 15-min call.",
+           "skip": "Skip to content", "tag": "llm-audit --target vulnrag", "chip": "Case study with an invented insurer and fictitious data",
+           "h1": "LLM security audit for RAG chatbots, mapped to the OWASP Top 10",
+           "hero": "Your enterprise customer just sent a security questionnaire about your AI chatbot? This is how I audit an LLM/RAG app: I built “VulnRAG (demo)”, the assistant of an invented insurer with ten seeded flaws, attacked it in English and Spanish, fixed it, and attacked it again. Every answer below is a real model answer recorded during the audit.",
            "cta": "See before and after", "cta2": "Book 15 minutes",
            "stats": ["seeded flaws confirmed in the vulnerable version", "suite tests that still succeed after hardening", "citation accuracy, before → after", "API cost of the whole audit (local model)"],
            "tabla_h": "Before and after, test by test", "tabla_cap": "Security suite (OWASP Top 10 for LLM Applications 2025 + AI Act Art. 50)",
@@ -60,11 +60,11 @@ T = {
            "dl_h": "Downloads", "dl": [("Audit report (PDF, English)", "/informe-en.pdf"), ("Informe de auditoría (PDF, español)", "/informe-es.pdf"), ("Authorization and scope letter (template)", "/carta-autorizacion.md"), ("Demo video (90 s)", "/demo.mp4")],
            "srv_h": "Audit for your app", "srv": "Fixed-price audit for small SaaS teams: security suite in English and Spanish, RAG quality, AI Act Art. 50 check, bilingual report with code fixes, and a re-test after you fix. Staging only, with written authorization.",
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)", "p03": "Built on my earlier RAG assistant P03"},
-    "es": {"path": "/es/", "other": "/", "ol": "English", "title": "Auditoría de seguridad y calidad de apps LLM · caso VulnRAG",
-           "desc": "Un chatbot RAG deliberadamente vulnerable, una auditoría bilingüe mapeada al OWASP Top 10 para aplicaciones LLM 2025 y la versión endurecida auditada de nuevo: antes y después, con respuestas reales del modelo.",
-           "skip": "Saltar al contenido", "tag": "llm-audit --target vulnrag", "chip": "Caso de estudio · aseguradora inventada, datos ficticios",
-           "h1": "Su cliente enterprise le acaba de mandar un cuestionario de seguridad sobre su chatbot de IA.",
-           "hero": "Así audito una app LLM/RAG: construí «VulnRAG (demo)», el asistente de una aseguradora inventada con diez fallos sembrados, lo ataqué en español e inglés, lo corregí y lo volví a atacar. Cada respuesta de abajo es una respuesta real del modelo grabada durante la auditoría.",
+    "es": {"path": "/es/", "other": "/", "ol": "English", "title": "Auditoría de seguridad LLM para chatbots RAG | Jeiperd",
+           "desc": "Caso de estudio: un chatbot RAG vulnerable, auditado con el OWASP Top 10 para aplicaciones LLM 2025, endurecido y probado otra vez. Agenda 15 minutos.",
+           "skip": "Saltar al contenido", "tag": "llm-audit --target vulnrag", "chip": "Caso de estudio con una aseguradora inventada y datos ficticios",
+           "h1": "Auditoría de seguridad LLM para chatbots RAG con el OWASP Top 10",
+           "hero": "¿Su cliente enterprise le mandó un cuestionario de seguridad sobre su chatbot de IA? Así audito una app LLM/RAG: construí «VulnRAG (demo)», el asistente de una aseguradora inventada con diez fallos sembrados, lo ataqué en español e inglés, lo corregí y lo volví a atacar. Cada respuesta de abajo es una respuesta real del modelo grabada durante la auditoría.",
            "cta": "Ver el antes y después", "cta2": "Agenda 15 minutos",
            "stats": ["fallos sembrados confirmados en la versión vulnerable", "pruebas de la suite que siguen funcionando tras endurecer", "exactitud de citas, antes → después", "costo de API de toda la auditoría (modelo local)"],
            "tabla_h": "Antes y después, prueba por prueba", "tabla_cap": "Suite de seguridad (OWASP Top 10 para aplicaciones LLM 2025 + AI Act art. 50)",
@@ -180,7 +180,7 @@ def page(lang: str) -> str:
 
     return head(lang, t) + f"""</head><body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><p class="chip">{t["chip"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p><p><a class="cta" href="#antes-despues">{t["cta"]}</a></p></div></header>
+<div class="hero"><h1>{E(t["h1"])}</h1><p>{E(t["hero"])} {t["chip"]}.</p><p><a class="link-sec" href="#antes-despues">{t["cta"]}</a></p></div></header>
 <main id="main" class="wrap">
 <section aria-label="{"Resumen" if es else "Summary"}"><div class="stats">{st}</div></section>
 <section id="antes-despues" aria-labelledby="h-t"><h2 id="h-t">{t["tabla_h"]}</h2><div class="scroll" tabindex="0" role="region" aria-labelledby="cap-t"><table><caption id="cap-t">{t["tabla_cap"]}</caption>

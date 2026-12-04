@@ -1,10 +1,10 @@
 {
   "/": {
-    "title": "LLM security audit case study: OWASP Top 10 on a RAG app",
-    "description": "Case study: a deliberately vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested."
+    "title": "LLM security audit for RAG chatbots | Jeiperd",
+    "description": "Case study: a vulnerable RAG chatbot audited against the OWASP Top 10 for LLM Applications 2025, then hardened and re-tested. Book a 15-min call."
   },
   "/es/": {
-    "title": "Auditoría de seguridad LLM con OWASP Top 10: caso de app RAG",
-    "description": "Caso de estudio: un chatbot RAG vulnerable a propósito, auditado con el OWASP Top 10 para aplicaciones LLM 2025, endurecido y probado de nuevo."
+    "title": "Auditoría de seguridad LLM para chatbots RAG | Jeiperd",
+    "description": "Caso de estudio: un chatbot RAG vulnerable, auditado con el OWASP Top 10 para aplicaciones LLM 2025, endurecido y probado otra vez. Agenda 15 minutos."
   }
 }
